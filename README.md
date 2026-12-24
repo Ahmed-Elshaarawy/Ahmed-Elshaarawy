@@ -21,7 +21,7 @@ Full-stack and applied AI engineer who builds and ships complete software produc
 role: Full-Stack & Applied AI Engineer
 focus: Production Mobile & Web Systems, Applied AI/LLMs
 craft: Flutter & Firebase, Next.js & Three.js, PyTorch & TensorFlow
-current: Day Loop, Portfolio Studio, OctoGrow AI
+current: Day Loop, Portfolio Studio
 shipped: 2 App Stores (iOS & Android), 13 Cinematic Web Worlds, 5 Languages
 ```
 
